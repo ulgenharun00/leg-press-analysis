@@ -100,10 +100,11 @@ This repository documents the full CAD/CAE workflow for a commercial-grade 45° 
 
 ## FEA Animations
 
-| Simulation | Link |
-| :--- | :--- |
-| Transient Stroke Motion (0–4 s) | [Watch on Vimeo](https://vimeo.com/1258133063) |
-| Transient Free-Fall Impact | [Watch on Vimeo](https://vimeo.com/1258131557) |
+| Simulation | Stream | Raw File |
+| :--- | :--- | :--- |
+| Transient Stroke Motion (0–4 s) | [Watch on Vimeo](https://vimeo.com/1258133063) | [Stroke Video.wmv](media/Stroke%20Video.wmv) |
+| Transient Free-Fall Impact | [Watch on Vimeo](https://vimeo.com/1258131557) | [Impact Video.wmv](media/Impact%20Video.wmv) |
+
 
 ## Repository Structure
 
@@ -121,7 +122,12 @@ leg-press-analysis/
 │   ├── 07_fatigue_fos.png
 │   ├── 08_stroke_stress.png
 │   ├── 09_impact_deformation.png
-│   └── 10_impact_carriage_stress.png
+│   ├── 10_impact_carriage_stress.png
+│   ├── Impact Video.wmv
+│   ├── Photo 1.PNG
+│   ├── Photo 2.PNG
+│   ├── Photo 3.PNG
+│   └── Stroke Video.wmv
 ├── LICENSE
 └── README.md
 ```
