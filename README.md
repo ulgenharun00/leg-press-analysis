@@ -16,6 +16,7 @@
 </p>
 
 <p>
+  <a href="docs/Leg_Press_CAE_Summary.pdf"><img src="https://img.shields.io/badge/Summary-7_pp._Slides-0B2142?style=flat-square" alt="Summary Slides" /></a>
   <a href="docs/Leg_Press_Structural_Analysis_Report_EN.pdf"><img src="https://img.shields.io/badge/Report-69_pp._PDF-B31B1B?style=flat-square" alt="Full Technical Report" /></a>
   <a href="https://grabcad.com/library/45-commercial-leg-press-1"><img src="https://img.shields.io/badge/GrabCAD-3D_STEP_Model-DA291C?style=flat-square" alt="GrabCAD Model" /></a>
   <a href="https://vimeo.com/1258133063"><img src="https://img.shields.io/badge/Vimeo-Stroke_Motion_FEA-1AB7EA?style=flat-square&amp;logo=vimeo&amp;logoColor=white" alt="Stroke Motion Animation" /></a>
@@ -30,6 +31,7 @@
 
 This repository documents the full CAD/CAE workflow for a commercial-grade 45° Leg Press machine developed as a senior mechanical engineering team project. It combines the complete 3D assembly design, static and fatigue verification under extreme gym loading, dynamic stroke kinematics, and accidental free-fall impact scenarios.
 
+- **Quick Summary (7 pp., Slides):** [docs/Leg_Press_CAE_Summary.pdf](docs/Leg_Press_CAE_Summary.pdf)
 - **Full Technical Report (69 pp., EN):** [docs/Leg_Press_Structural_Analysis_Report_EN.pdf](docs/Leg_Press_Structural_Analysis_Report_EN.pdf)
 - **3D CAD Assembly (STEP & Renders):** [GrabCAD — 45° Commercial Leg Press](https://grabcad.com/library/45-commercial-leg-press-1)
 - **FEA Animations (Vimeo):** [Transient Stroke Motion](https://vimeo.com/1258133063) · [Transient Impact Analysis](https://vimeo.com/1258131557)
@@ -111,6 +113,7 @@ This repository documents the full CAD/CAE workflow for a commercial-grade 45° 
 ```text
 leg-press-analysis/
 ├── docs/
+│   ├── Leg_Press_CAE_Summary.pdf
 │   └── Leg_Press_Structural_Analysis_Report_EN.pdf
 ├── media/
 │   ├── 01_cad_assembly.png
