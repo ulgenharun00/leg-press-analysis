@@ -2,7 +2,7 @@
 
 Structural, fatigue, transient motion, and free-fall impact verification of a 45° commercial Leg Press machine designed in **SOLIDWORKS** and analyzed in **ANSYS Workbench**, referencing **TS EN ISO 20957-1/2 (Class S)**.
 
-- **Full Report (69 pp., EN):** [docs/Leg_Press_Structural_Analysis_Report_EN.pdf](docs/Leg_Press_Structural_Analysis_Report_EN.pdf)
+- **Full Report (EN):** [docs/Leg_Press_Structural_Analysis_Report_EN.pdf](docs/Leg_Press_Structural_Analysis_Report_EN.pdf)
 - **3D CAD Assembly (STEP & renders):** GrabCAD — *45° Commercial Leg Press* (link in **About → Website**)
 - **FEA Animations:** Vimeo — Transient Stroke Motion (`https://vimeo.com/1258133063`) & Impact analysis
 
